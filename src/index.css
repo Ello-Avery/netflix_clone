@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Netflix brand colors */
+  --color-netflix-red: #e50914;
+  --color-netflix-red-hover: #f40612;
+  --color-netflix-red-dark: #b00710;
+  --color-netflix-black: #000000;
+  --color-netflix-dark: #141414;
+  --color-netflix-gray: #181818;
+  --color-netflix-gray-light: #2f2f2f;
+  --color-netflix-text: #ffffff;
+  --color-netflix-text-muted: #b3b3b3;
+  --color-netflix-border: #333333;
+
+  /* Typography */
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Bebas Neue", "Inter", sans-serif;
+
+  /* Font sizes for hero text */
+  --text-hero: 3rem;
+  --text-hero-lg: 4rem;
+  --text-hero-xl: 5rem;
+}
+
+/* Base styles */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--color-netflix-black);
+  color: var(--color-netflix-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Headings — Netflix uses heavy, tight headings */
+/* h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 2.5vw, 1.875rem);
+  font-weight: 400;
+  line-height: 1.3;
+} */
